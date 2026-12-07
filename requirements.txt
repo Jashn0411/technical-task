@@ -1,0 +1,7 @@
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+pandas>=2.0
+streamlit>=1.35
+# Optional: only needed for `python scrape.py --browser` (headless-browser fallback)
+# playwright>=1.44
